@@ -144,7 +144,6 @@ Open the frontend:
 http://YOUR_EC2_PUBLIC_IP:3000
 ```
 
-For Killercoda, open the generated port 3000 URL.
 
 ## 10. Verify Frontend Runtime Configuration
 
@@ -248,7 +247,7 @@ Build Docker Images
 Push Images to Docker Hub
    |
    v
-Pull Images on AWS EC2 / Killercoda
+Pull Images on AWS EC2
    |
    v
 Create Docker Network
